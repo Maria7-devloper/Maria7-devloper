@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Animated profile banner for Maria Shabbir, Software Engineering Student, with technology chips">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="52%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="55%" stop-color="#241b45"/>
+      <stop offset="100%" stop-color="#123b43"/>
+    </linearGradient>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+      .muted { fill: #cbd5e1; }
+      .white { fill: #f8fafc; }
+      .accent { fill: #67e8f9; }
+      .pulse { animation: pulse 4s ease-in-out infinite; }
+      .flow { animation: flow 7s linear infinite; }
+      @keyframes pulse { 0%,100% { opacity:.65 } 50% { opacity:1 } }
+      @keyframes flow { from { stroke-dashoffset:0 } to { stroke-dashoffset:-240 } }
+      
+    </style>
+  </defs>
+  
+  <rect x="3" y="3" width="1194" height="214" rx="24" fill="url(#card)" stroke="#475569" stroke-opacity=".65"/>
+  <path d="M24 185 C220 120 340 235 530 165 S850 105 1176 165" fill="none" stroke="url(#grad)" stroke-width="3" stroke-dasharray="12 10" class="flow"/>
+  <circle cx="1090" cy="45" r="95" fill="#7c3aed" opacity=".10" class="pulse"/>
+  <circle cx="1120" cy="165" r="70" fill="#14b8a6" opacity=".10" class="pulse"/>
+  <text x="52" y="76" class="white" font-size="42" font-weight="750">Maria Shabbir</text>
+  <text x="54" y="112" class="accent" font-size="21" font-weight="600">Software Engineering Student</text>
+  <text x="54" y="145" class="muted" font-size="16">Learning, building, and growing through software development.</text>
+  <g font-size="13" font-weight="650" text-anchor="middle">
+    <rect x="54" y="164" width="92" height="30" rx="15" fill="#1d4ed8"/><text x="100" y="184" class="white">Python</text>
+    <rect x="154" y="164" width="92" height="30" rx="15" fill="#5b21b6"/><text x="200" y="184" class="white">Django</text>
+    <rect x="254" y="164" width="78" height="30" rx="15" fill="#0f766e"/><text x="293" y="184" class="white">HTML</text>
+    <rect x="340" y="164" width="72" height="30" rx="15" fill="#1d4ed8"/><text x="376" y="184" class="white">CSS</text>
+    <rect x="420" y="164" width="110" height="30" rx="15" fill="#5b21b6"/><text x="475" y="184" class="white">JavaScript</text>
+    <rect x="538" y="164" width="70" height="30" rx="15" fill="#0f766e"/><text x="573" y="184" class="white">C++</text>
+  </g>
+
+</svg>
